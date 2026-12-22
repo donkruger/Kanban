@@ -30,6 +30,8 @@ macOS DMGs are **signed and notarized** with Apple Developer ID. The Windows ins
 - **A Markdown context manager for agents.** With your consent it writes `AGENTS.md`, `CLAUDE.md`, `.github/copilot-instructions.md` and `.kanban/AGENT_RULES.md`, and never overwrites your own edits.
 - **Local-first.** Share a board through iCloud Drive, Dropbox, Google Drive, OneDrive or Git. There is no Kanban Pro server.
 
+Guide: [Kanban Pro as a Markdown project manager with an embedded CLI and agent automation](https://goodguyapps.com/guides/markdown-project-manager/) (includes how to connect an MCP client to `kp mcp`).
+
 Full product facts for AI agents: [goodguyapps.com/llms.txt](https://goodguyapps.com/llms.txt) and [goodguyapps.com/api/product.json](https://goodguyapps.com/api/product.json).
 
 ## Website
