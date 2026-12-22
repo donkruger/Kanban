@@ -6,7 +6,7 @@ https://github.com/user-attachments/assets/cd87432b-c064-43b5-a03c-c2dbdc94284f
 
 # Kanban Pro
 
-A local-first, filesystem-backed Kanban board. Your boards live as Markdown files on disk — fully portable, AI-agent readable, no vendor lock-in.
+**Kanban Pro is a free, local-first Markdown project manager for macOS, Windows and Linux, with an embedded CLI and agentic workflow automation.** Every ticket is a Markdown file with YAML frontmatter on your own disk. It ships a `kp` CLI and an MCP server, runs coding agents in per-ticket terminals, and can hand a card to an agent automatically when it enters a column. No account, no cloud, no subscription.
 
 ![Total Downloads](https://img.shields.io/github/downloads/donkruger/Kanban/total?style=flat&label=Downloads&color=brightgreen&cacheSeconds=300) ![Latest Release Downloads](https://img.shields.io/github/downloads/donkruger/Kanban/latest/total?style=flat&label=Latest%20Downloads&color=success&cacheSeconds=300) ![Latest Release](https://img.shields.io/github/v/release/donkruger/Kanban?style=flat&label=Latest&color=blue&cacheSeconds=300) ![Platforms](https://img.shields.io/badge/Platforms-macOS%20%7C%20Windows%20%7C%20Linux-lightgrey?style=flat)
 
@@ -21,6 +21,17 @@ A local-first, filesystem-backed Kanban board. Your boards live as Markdown file
 
 macOS DMGs are **signed and notarized** with Apple Developer ID. The Windows installer is currently unsigned pending an EV code-signing certificate; Windows SmartScreen may display a warning on first launch — click "More info" → "Run anyway". Linux ships as an **AppImage** (x64); make it executable (`chmod +x`) then run it.
 
+## What it is
+
+- **A Markdown project manager.** Tickets are `tickets/T-<id>.md` files and Docs pages are nested `.md` files in `pages/`, so Git, Obsidian, any editor or any agent can read and change them. Seven views over the same files: Board, List, Calendar, Docs, Gantt, Team and Neuron.
+- **A Markdown task manager for people and AI agents on one board.** Custom fields, filters, subtasks, comments, an activity log per ticket and work claims, so agents don't take the same ticket twice.
+- **An embedded CLI.** `kp` reads, creates, moves, claims and verifies tickets from any terminal. `kp mcp` is a stdio Model Context Protocol server over the same commands and the same audit trail.
+- **Agentic workflow automation.** Per-ticket terminals launch Claude Code, Codex, Cursor Agent, aider, Amp, OpenCode, Goose or Antigravity, briefed with the ticket's context. Agent Stages turn columns into a pipeline (for example Plan, Build, Review): when a card enters a stage, that column's agent runs and picks the next column. Off by default, with a comment, transcript and audit receipt for every run.
+- **A Markdown context manager for agents.** With your consent it writes `AGENTS.md`, `CLAUDE.md`, `.github/copilot-instructions.md` and `.kanban/AGENT_RULES.md`, and never overwrites your own edits.
+- **Local-first.** Share a board through iCloud Drive, Dropbox, Google Drive, OneDrive or Git. There is no Kanban Pro server.
+
+Full product facts for AI agents: [goodguyapps.com/llms.txt](https://goodguyapps.com/llms.txt) and [goodguyapps.com/api/product.json](https://goodguyapps.com/api/product.json).
+
 ## Website
 
 [goodguyapps.com](https://goodguyapps.com)
@@ -31,4 +42,4 @@ macOS DMGs are **signed and notarized** with Apple Developer ID. The Windows ins
 
 ## License
 
-Kanban Pro is proprietary software. All rights reserved.
+Kanban Pro is free, closed-source proprietary software (free during Early Access: no subscription, no sign-up, no paid tier). All rights reserved. This repository hosts the releases and the public issue tracker.
