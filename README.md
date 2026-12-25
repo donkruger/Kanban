@@ -6,6 +6,8 @@ https://github.com/user-attachments/assets/cd87432b-c064-43b5-a03c-c2dbdc94284f
 
 # Kanban Pro
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-donkruger-kanban-f93d3f9c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-donkruger-kanban-f93d3f9c)
+
 **Kanban Pro is a free, local-first Markdown project manager for macOS, Windows and Linux, with an embedded CLI and agentic workflow automation.** Every ticket is a Markdown file with YAML frontmatter on your own disk. It ships a `kp` CLI and an MCP server, runs coding agents in per-ticket terminals, and can hand a card to an agent automatically when it enters a column. No account, no cloud, no subscription.
 
 ![Total Downloads](https://img.shields.io/github/downloads/donkruger/Kanban/total?style=flat&label=Downloads&color=brightgreen&cacheSeconds=300) ![Latest Release Downloads](https://img.shields.io/github/downloads/donkruger/Kanban/latest/total?style=flat&label=Latest%20Downloads&color=success&cacheSeconds=300) ![Latest Release](https://img.shields.io/github/v/release/donkruger/Kanban?style=flat&label=Latest&color=blue&cacheSeconds=300) ![Platforms](https://img.shields.io/badge/Platforms-macOS%20%7C%20Windows%20%7C%20Linux-lightgrey?style=flat)
