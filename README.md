@@ -42,6 +42,13 @@ Guide: [Kanban Pro as a Markdown project manager with an embedded CLI and agent 
 
 Full product facts for AI agents: [goodguyapps.com/llms.txt](https://goodguyapps.com/llms.txt) and [goodguyapps.com/api/product.json](https://goodguyapps.com/api/product.json).
 
+## Listed in
+
+- **MCP:** [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=kanban-pro) (`io.github.donkruger/kanban-pro`) and [Awesome MCP Servers](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/project--task-management.md) by TensorBlock
+- **Coding agents:** [Awesome Multi-Agent Orchestrators](https://github.com/Agent-Analytics/awesome-multi-agent-orchestrators), [Awesome Software Factories](https://github.com/varun1505/awesome-software-factories), [Awesome Claude Code Toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit), [Awesome Claude Code Mastery](https://github.com/shahshrey/awesome-claude-code-mastery) and [AI Coding Landscape](https://github.com/joylarkin/AI-Coding-Landscape)
+- **Agent memory:** [Awesome Agent Memory](https://github.com/TeleAI-UAGI/Awesome-Agent-Memory)
+- **Linux:** [AppImageHub](https://appimage.github.io/Kanban_Pro/), [Portable Linux Apps](https://portable-linux-apps.github.io/apps/kanban.html) and [Awesome Linux Apps](https://github.com/cuongtk8/awesome-linux-apps)
+
 ## Website
 
 [goodguyapps.com](https://goodguyapps.com)
